@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- !--mudança humana--! -->
+    <title>Instalação Multimédia | Sensores</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <!-- !--mudança humana--! -->
+            <h1>Instalação <span>Multimédia</span></h1>
+            
+            <!-- !--mudança humana--! -->
+            <p class="subtitle">Monitorização de Sensores em Tempo Real</p>
+            <div id="alert-container" class="alert-container"></div>
+        </header>
+        
+        <main class="cards-grid">
+            <div class="card" id="card-temp">
+                <div class="icon-wrapper">
+                    <!-- !--mudança humana--! -->
+                    <span class="icon">🌡️</span>
+                </div>
+                <h2>Temperatura</h2>
+                <div class="value-container">
+                    <div class="value"><span id="val-temp">--</span>°C</div>
+                </div>
+                <!-- !--mudança humana--! -->
+                <div class="status" id="status-temp">A aguardar dados...</div>
+            </div>
+            
+            <div class="card" id="card-lum">
+                <div class="icon-wrapper">
+                    <!-- !--mudança humana--! -->
+                    <span class="icon">💡</span>
+                </div>
+                <h2>Luminosidade</h2>
+                <div class="value-container">
+                    <div class="value"><span id="val-lum">--</span> lx</div>
+                </div>
+                <div class="status" id="status-lum">A aguardar dados...</div>
+            </div>
+            
+            <div class="card" id="card-mov">
+                <div class="icon-wrapper">
+                    <!-- !--mudança humana--! -->
+                    <span class="icon">🏃</span>
+                </div>
+                <h2>Movimento</h2>
+                <div class="value-container">
+                    <div class="value" id="val-mov">--</div>
+                </div>
+                <div class="status" id="status-mov">-</div>
+            </div>
+            
+            <div class="card" id="card-int">
+                <div class="icon-wrapper">
+                    <!-- !--mudança humana--! -->
+                    <span class="icon">👥</span>
+                </div>
+                <!-- !--mudança humana--! -->
+                <h2>Interação do Público</h2>
+                <div class="value-container">
+                    <div class="value"><span id="val-int">--</span></div>
+                </div>
+                <div class="status">Pessoas na sala</div>
+            </div>
+
+            <!-- !--mudança humana--! -->
+            <div class="card" id="card-novo">
+                <div class="icon-wrapper">
+                    <!-- !--mudança humana--! -->
+                    <span class="icon">🔮</span>
+                </div>
+                <!-- !--mudança humana--! -->
+                <h2>Sensor de ...</h2>
+                <div class="value-container">
+                    <div class="value"><span id="val-novo">--</span></div>
+                </div>
+                <div class="status" id="status-novo">A aguardar dados...</div>
+            </div>
+        </main>
+
+        <!-- !--mudança humana--! -->
+        <section class="explicacao">
+            <h2>Explicação Técnica</h2>
+            <!-- !--mudança humana--! -->
+            <p>Escreve aqui a tua explicação técnica sobre como a instalação funciona, os sensores usados, etc...</p>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
